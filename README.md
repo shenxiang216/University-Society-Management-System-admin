@@ -1,6 +1,6 @@
 # University-Society-Management-System-admin 社团管理系统服务端
 ## 访问域名
-[社团管理系统](usms.mmyxyz.xyz)
+社团管理系统
 
 ## 系统角色
 > 不同角色将展示不同的界面，对应不同的操作权限和功能
