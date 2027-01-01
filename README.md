@@ -1,46 +1,20 @@
-# University-Society-Management-System-admin 社团管理系统服务端
-## 访问域名
-社团管理系统
+# 高校社团管理系统
 
-## 系统角色
-> 不同角色将展示不同的界面，对应不同的操作权限和功能
-* 1.普通用户
-  * 创建社团
-  * 修改密码
-  * 修改个人信息
-* 2.系统管理员
-  * 管理系统所有用户
-  * 管理系统所有社团
-  * 修改密码
-  * 修改个人信息
-* 3.社团创建者
-  * 创建社团
-  * 添加人员加入社团
-  * 修改密码
-  * 修改个人信息
-* 4.社团管理员
-  * 发布社团活动
-  * 修改密码
-  * 修改个人信息
-## 测试账号
-* 普通用户
-  * 账号：
-  * 密码：
-* 系统管理员
-  * 账号：
-  * 密码：
+项目包含管理端和服务端，均保留在独立目录中。
 
-## 技术路线
-* antd
-* react
-* webpack
-* nginx
-* mongodb
+## 目录
 
-## 部署环境
-* 阿里云centos
-* node
-* pm2
-* mongodb
-* nginx
+- `apps/admin`：React + TypeScript + Ant Design 管理端
+- `apps/server`：Koa + TypeScript + MongoDB 服务端
 
+## 开发
+
+```sh
+cd apps/admin && npm install && npm start
+```
+
+```sh
+cd apps/server && npm install && npm run init
+```
+
+服务端运行前请按 `apps/server/config.json` 配置 MongoDB 连接。原项目说明分别保留在 `apps/admin/README.md` 和 `apps/server/README.md`。
